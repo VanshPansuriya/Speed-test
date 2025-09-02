@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Theme Colors -->
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="accent">#FF4081</color>
+    <color name="accent_dark">#F50057</color>
+    
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#B00020</color>
+    
+    <!-- Dark Theme Colors -->
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#B3FFFFFF</color>
+    
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    
+    <!-- Speed Test Colors -->
+    <color name="speed_good">#4CAF50</color>
+    <color name="speed_medium">#FFC107</color>
+    <color name="speed_poor">#F44336</color>
+    
+    <!-- Chart Colors -->
+    <color name="chart_download">#4CAF50</color>
+    <color name="chart_upload">#2196F3</color>
+    <color name="chart_ping">#FF9800</color>
+    <color name="chart_jitter">#9C27B0</color>
+    <color name="chart_grid">#E0E0E0</color>
+    <color name="chart_grid_dark">#424242</color>
+    
+    <!-- Status Colors -->
+    <color name="status_good">#4CAF50</color>
+    <color name="status_warning">#FFC107</color>
+    <color name="status_error">#F44336</color>
+</resources>
